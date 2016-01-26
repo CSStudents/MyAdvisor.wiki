@@ -4,7 +4,7 @@
 
 * Clients should be able to view all services in their portfolio.
 * Clients should be able to view a year-to-date bill and their current unpaid balance.
-* Clients should be able to view a list of services provided by each advisor who is servicing them.
+* Clients should be able to view a list of services provided by their advisors.
 * Clients should not be able to access information of clients besides themselves.
 * Clients should be able to edit personal information such as phone numbers and current address.
 
