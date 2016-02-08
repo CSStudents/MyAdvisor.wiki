@@ -1,3 +1,9 @@
+### General guidelines:
+
+* Clarify features before implementing
+* Add unit tests before pushing
+* Work on the dev branch
+
 ### Definition of done (user story/issue):
 
 * All acceptance criteria met
