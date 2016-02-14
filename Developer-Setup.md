@@ -1,6 +1,21 @@
+### Git
+
 Clone the repository:
 - git clone https://github.com/CSStudents/MyAdvisor.git
 
 Checkout the dev branch:
 - git fetch origin
 - git checkout dev
+
+### Play Framework:
+https://www.playframework.com/download
+- download Play 2.4.6 "Damiya", typesafe-activator-1.3.7-minimal.zip
+- OR offline distribution, typesafe-activator-1.3.7.zip
+  - prefer offline distr for running play with/without internet connection
+
+All activator commands are used from within the project directory.
+
+To run the project: "activator run"
+To run tests: "activator test"
+To open the Play console: "activator"
+To prepare the project to be used in Eclipse: "activator", then "eclipse"
