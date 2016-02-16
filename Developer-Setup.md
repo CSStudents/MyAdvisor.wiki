@@ -30,5 +30,5 @@ To prepare the project to be used in Eclipse: "activator", then "eclipse"
 - Run any Heroku commands
 
 Heroku documentation:
-https://devcenter.heroku.com/start
-https://devcenter.heroku.com/articles/heroku-postgresql
+- https://devcenter.heroku.com/start
+- https://devcenter.heroku.com/articles/heroku-postgresql
