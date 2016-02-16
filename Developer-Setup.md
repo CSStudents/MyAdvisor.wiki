@@ -34,6 +34,8 @@ To prepare the project to be used in Eclipse: "activator", then "eclipse"
 Example PSQL commands:
 - \d
   - lists all relations (tables)
+- \d [relation]
+  - shows all columns, types, special attributes (eg. NOT NULL) for a given relation 
 - select * from TABLE_NAME;
   - lists all rows from TABLE_NAME
 
@@ -42,4 +44,4 @@ Heroku documentation:
 - https://devcenter.heroku.com/articles/heroku-postgresql
 
 PSQL documentation:
-- http://www.postgresql.org/docs/9.5/static/app-psql.html
+- http://www.postgresql.org/docs/current/static/app-psql.html
