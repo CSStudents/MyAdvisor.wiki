@@ -35,7 +35,7 @@ Example PSQL commands:
 - \d
   - lists all relations (tables)
 - \d [relation]
-  - shows all columns, types, special attributes (eg. NOT NULL) for a given relation 
+  - lhows all columns, types, special attributes (eg. NOT NULL) for a given relation 
 - select * from TABLE_NAME;
   - lists all rows from TABLE_NAME
 
