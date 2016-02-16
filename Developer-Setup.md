@@ -32,8 +32,14 @@ To prepare the project to be used in Eclipse: "activator", then "eclipse"
   - > heroku pg:psql --app heroku-postgres-4d02c3db HEROKU_POSTGRESQL_GOLD
 
 Example PSQL commands:
+- \d
+  - lists all relations (tables)
 - select * from TABLE_NAME;
+  - lists all rows from TABLE_NAME
 
 Heroku documentation:
 - https://devcenter.heroku.com/start
 - https://devcenter.heroku.com/articles/heroku-postgresql
+
+PSQL documentation:
+- http://www.postgresql.org/docs/9.5/static/app-psql.html
