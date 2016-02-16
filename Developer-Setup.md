@@ -23,11 +23,13 @@ To prepare the project to be used in Eclipse: "activator", then "eclipse"
 ### Heroku Postgres:
 - Install the Heroku toolbelt for your OS (https://toolbelt.herokuapp.com/)
 - Install Postgres SQL for your OS (https://devcenter.heroku.com/articles/heroku-postgresql#local-setup)
+- Add the path to Postgres SQL's bin directory to your environmental variables
 - Clone the app repository
   - > cd [Parent Directory For App Repository]
   - > heroku git:clone -a heroku-postgres-4d02c3db
 - > cd heroku-postgres-4d02c3db
 - Run any Heroku commands
+  - heroku pg:psql --app heroku-postgres-4d02c3db HEROKU_POSTGRESQL_GOLD
 
 Heroku documentation:
 - https://devcenter.heroku.com/start
