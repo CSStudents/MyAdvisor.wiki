@@ -29,7 +29,10 @@ To prepare the project to be used in Eclipse: "activator", then "eclipse"
   - > heroku git:clone -a heroku-postgres-4d02c3db
 - > cd heroku-postgres-4d02c3db
 - Run any Heroku commands
-  - heroku pg:psql --app heroku-postgres-4d02c3db HEROKU_POSTGRESQL_GOLD
+  - > heroku pg:psql --app heroku-postgres-4d02c3db HEROKU_POSTGRESQL_GOLD
+
+Example PSQL commands:
+- select * from TABLE_NAME;
 
 Heroku documentation:
 - https://devcenter.heroku.com/start
