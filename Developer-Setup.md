@@ -40,7 +40,7 @@ Example PSQL commands:
   - lists all rows from TABLE_NAME
 - select COL_NAME_1, COL_NAME_2,..., COL_NAME_N from TABLE_NAME where CONDITIONS;
   - lists specified columns for a table for all rows meeting specified conditions
-- insert into TABLE_NAME values (ATTR_1, ATTR_2,..., ATTR_N)
+- insert into TABLE_NAME values (ATTR_1, ATTR_2,..., ATTR_N);
   - inserts the tuple (ATTR_1, ATTR_2,..., ATTR_N) into TABLE_NAME
 
 Heroku documentation:
