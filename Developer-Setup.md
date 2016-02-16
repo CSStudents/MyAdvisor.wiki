@@ -19,3 +19,16 @@ To run the project: "activator run"
 To run tests: "activator test"
 To open the Play console: "activator"
 To prepare the project to be used in Eclipse: "activator", then "eclipse"
+
+### Heroku Postgres:
+- Install the Heroku toolbelt for your OS (https://toolbelt.herokuapp.com/)
+- Install Postgres SQL for your OS (https://devcenter.heroku.com/articles/heroku-postgresql#local-setup)
+- Clone the app repository
+  - > cd [Parent Directory For App Repository]
+  - > heroku git:clone -a heroku-postgres-4d02c3db
+- > cd heroku-postgres-4d02c3db
+- Run any Heroku commands
+
+Heroku documentation:
+https://devcenter.heroku.com/start
+https://devcenter.heroku.com/articles/heroku-postgresql
