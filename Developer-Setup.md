@@ -31,6 +31,11 @@ To prepare the project to be used in Eclipse: "activator", then "eclipse"
 - Run any Heroku commands
   - > heroku pg:psql --app heroku-postgres-4d02c3db HEROKU_POSTGRESQL_GOLD
 
+#### Manually deploying to Heroku:
+1. cd into main myadvisor directory (same level as .git)
+2. git remote add heroku https://git.heroku.com/heroku-postgres-4d02c3db.git
+3. git push heroku master
+
 Example PSQL commands:
 - \d
   - lists all relations (tables)
